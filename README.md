@@ -1,5 +1,7 @@
 # VaultPay API Documentation v2.4
 
+> **Disclaimer:** VaultPay is not a real product. This is a portfolio sample that shows API documentation work. There is no VaultPay service, and the URLs, accounts, certifications and data shown are examples only. NICE Actimize is named only as an example of a third-party fraud and compliance system. Nothing here connects to its products or is its documentation, and no company has endorsed this sample.
+
 Enterprise-grade REST API reference for VaultPay, a fictional payment processing platform. Built as a portfolio demonstration of production-quality API documentation using a single self-contained HTML file.
 
 ## Live Demo

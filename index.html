@@ -942,6 +942,9 @@
   .main::-webkit-scrollbar { width: 6px; }
   .main::-webkit-scrollbar-thumb { background: var(--border-light); border-radius: 4px; }
 
+  .disclaimer { margin-bottom: 24px; padding: 14px 18px; font-size: 14px; line-height: 1.6; color: var(--text-primary); background: var(--bg-secondary); border: 1px solid var(--border-light); border-left: 4px solid var(--accent-orange); border-radius: 8px; }
+  .disclaimer strong { display: block; font-size: 15px; }
+
   @media (max-width: 900px) {
     .sidebar { display: none; }
     .main { margin-left: 0; }
@@ -1088,6 +1091,11 @@
 <!-- ═══════════ MAIN CONTENT ═══════════ -->
 <main class="main">
 <div class="content-wrapper">
+
+  <aside class="disclaimer" aria-label="Disclaimer">
+    <strong>Disclaimer: VaultPay is not a real product.</strong>
+    This is a portfolio sample that shows API documentation work. There is no VaultPay service, and the URLs, accounts, certifications and data shown are examples only. NICE Actimize is named only as an example of a third-party fraud and compliance system. Nothing here connects to its products or is its documentation, and no company has endorsed this sample.
+  </aside>
 
   <!-- INTRO HERO -->
   <div class="intro-hero" id="overview">
